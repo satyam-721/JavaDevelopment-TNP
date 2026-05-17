@@ -1,0 +1,18 @@
+<%@ page language="java" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic JSP Form</title>
+
+    <link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+
+<%
+	String name = request.getParameter("username");
+	out.println("Welcome: "+name);
+%>
+</body>
+</html>

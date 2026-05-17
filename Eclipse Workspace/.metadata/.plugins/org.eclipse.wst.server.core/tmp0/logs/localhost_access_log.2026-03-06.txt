@@ -1,0 +1,10 @@
+127.0.0.1 - - [06/Mar/2026:17:03:50 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [06/Mar/2026:17:03:51 +0530] "GET /MavenTest/first.jsp HTTP/1.1" 200 195
+0:0:0:0:0:0:0:1 - - [06/Mar/2026:17:03:55 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [06/Mar/2026:17:05:24 +0530] "GET /MavenTest/first.jsp HTTP/1.1" 200 349
+0:0:0:0:0:0:0:1 - - [06/Mar/2026:17:05:27 +0530] "GET /MavenTest/first.jsp HTTP/1.1" 200 349
+0:0:0:0:0:0:0:1 - - [06/Mar/2026:17:07:38 +0530] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 808
+127.0.0.1 - - [06/Mar/2026:17:44:25 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [06/Mar/2026:17:44:26 +0530] "GET /MavenTest/studentForm.jsp HTTP/1.1" 200 364
+0:0:0:0:0:0:0:1 - - [06/Mar/2026:17:44:28 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [06/Mar/2026:17:44:39 +0530] "GET /MavenTest/result.jsp?roll=123&name=Satyam+Sagar+Prasad&marks=453 HTTP/1.1" 200 222

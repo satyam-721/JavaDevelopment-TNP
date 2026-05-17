@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="57350213-8f09-4f9d-8b46-b102e483db2c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/DSA/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/TNP.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/Assignment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/AtmMachine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/CountDigits.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/DoubleArr.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/EvenOdd.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/Exception.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/LibraryManagement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/Max.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/MultiThread.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/Pattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/Pattern2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/Reverse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/ReverseString.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/Swap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DSA/src/test.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/DSA" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="38px3w6jZCQHSNNifDU63xOau9V" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="57350213-8f09-4f9d-8b46-b102e483db2c" name="Changes" comment="" />
+      <created>1769510119514</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769510119514</updated>
+    </task>
+    <servers />
+  </component>
+</project>

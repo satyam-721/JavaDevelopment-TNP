@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="tomcat-annotations-api-11.0.14">
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/org/apache/tomcat/tomcat-annotations-api/11.0.14/tomcat-annotations-api-11.0.14.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

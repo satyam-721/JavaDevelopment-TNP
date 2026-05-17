@@ -1,0 +1,5 @@
+package com.satyam.model;
+
+public class Student {
+
+}

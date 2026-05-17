@@ -1,0 +1,19 @@
+<%@ page language="java" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Basic JSP Form</title>
+
+    <link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+
+<%
+	String name = request.getParameter("username");   //This request is initialised by jsp container
+	out.println("Welcome: "+name);
+	response.sendRedirect("redirect.html");
+%>
+</body>
+</html>
